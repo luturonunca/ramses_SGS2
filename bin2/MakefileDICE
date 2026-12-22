@@ -74,7 +74,7 @@ endif
 
 # --- MPI, ifort syntax for Xeon phi ------------------------------
 F90 = mpif90 -Wl,-z,noexecstack -ffree-line-length-none $(OMPFLAG)
-FFLAGS = -cpp $(DEFINES) -O3 -DNOSYSTEM
+FFLAGS = -cpp $(DEFINES) -O3
 
 # --- MPI, ifort syntax, additional checks -----------
 #F90 = mpif90
